@@ -34,7 +34,7 @@ Prepping Discord is exactly the same as with swgohdiscordbot.
         ...
     ]
     ```
-    The emoji code shows up before the player's name and can be any valid emoji code, and the payout time is in UTC.
+    The emoji code shows up before the player's name and can be any valid emoji code, and the payout time is in UTC. After editing the data, make sure to commit your changes.
 1. Create a heroku app, and define the following Config vars:
    | Name | Description |
    | --- | --- |
@@ -47,7 +47,7 @@ Prepping Discord is exactly the same as with swgohdiscordbot.
 1. Deploy the Heroku app.
 If the app was deployed successfully and is actually running, you should be able to access it on your browser at `https://<your-app-name>.herokuapp.com/payouts`. For example, mine is deployed on https://shardshenanigans.herokuapp.com/payouts. If you see a page saying it's unauthorized, that's fine - it's running as intended.
 ### Uptimerobot
-Setup is mostly the same as swgohdiscordbot.
+Setup is mostly the same as swgohdiscordbot. Technically you don't have to use uptimerobot, just make sure that whatever pingbot you use supports HTTP Basic Authentication.
 1. Log in to https://uptimerobot.com/.
 1. Browse to the Dashboard and click on "+ Add New Monitor".
 1. Choose "HTTP(S)" for monitor type, give it a name, and paste the Heroku app's URL (including the `/payouts` part) into the URL field.
