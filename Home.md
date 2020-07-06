@@ -14,7 +14,7 @@ Prepping Discord is exactly the same as with swgohdiscordbot.
 1. Replace the zeros in this URL with the Client ID from step 3: https://discordapp.com/api/oauth2/authorize?client_id=000000000000000000&scope=bot&permissions=8
 1. Copy the edited URL into your browser and you’ll be prompted to choose which server the bot should join. Select the channel you want the bot to operate in and copy the last part of the URL. The numbers after the last slash are the Channel ID. (For example, in https://discordapp.com/channels/000000000000000000/111111111111111111 the Channel ID is 111111111111111111). **Note:** It's recommended that you create a dedicated channel for this bot, because the bot deletes all messages in the channel before sending the message containing the countdown.
 ### Heroku
-1. First, [duplicate](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/duplicating-a-repository) this repo into your own.
+1. First, fork or [duplicate](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/duplicating-a-repository) this repo into your own.
 1. Checkout the `heroku` branch and update _shard-data.json_ as needed. The format of the payout data is like so:
 
     ```
