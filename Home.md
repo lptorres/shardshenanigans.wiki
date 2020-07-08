@@ -44,6 +44,7 @@ Prepping Discord is exactly the same as with swgohdiscordbot.
    | CHANNEL_ID | The channel id from Step 8 of the [Discord setup](#discord). |
    | CORS_ALLOWED_ORIGINS | Domains of bots, separated by commas, allowed to access the app. For example: `uptimerobot.com` will only allow uptimerobot. `uptimerobot.com, pingdom.com` will allow uptimerobot.com and pingdom.com. You can also just provide the value `*` to allow any domains.
    | LOG_LEVEL | _Optional_. The default is `20`. Set this to `10` to view more detailed debugging logs in the app logs. |
+   | SHARD_DATA | _Optional_. Set this to the path of the shard data json file in your repo, if you don't name it the default (`shard-data.json`). |
 1. Deploy the Heroku app.
 If the app was deployed successfully and is actually running, you should be able to access it on your browser at `https://<your-app-name>.herokuapp.com/payouts`. For example, mine is deployed on https://shardshenanigans.herokuapp.com/payouts. If you see a page saying it's unauthorized, that's fine - it's running as intended.
 ### Uptimerobot
